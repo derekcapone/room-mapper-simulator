@@ -1,0 +1,3 @@
+.venv/
+ui_generated/
+*__pycache__*
