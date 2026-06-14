@@ -1,10 +1,9 @@
 import numpy as np
 import pyqtgraph as pg
-from pyqtgraph import ScatterPlotItem
 from pyqtgraph.Qt import QtWidgets
 
 
-class PlotHandler:
+class RoomPainterPlotHandler:
     def __init__(self):
         self.plot = pg.plot()
         self.plot.setAspectLocked()
@@ -13,7 +12,7 @@ class PlotHandler:
         self.lines = []
         
         # Initialize individual points
-        self.individual_points = ScatterPlotItem(size=3, brush='r')
+        self.individual_points = pg.ScatterPlotItem(size=3, brush='r')
         self.plot.addItem(self.individual_points)
         self.individual_points_data = np.empty(shape=(0, 2))
 
@@ -75,7 +74,7 @@ class Coordinate:
 if __name__ == "__main__":
     app = QtWidgets.QApplication([])
     
-    plot_handler = PlotHandler()
+    plot_handler = RoomPainterPlotHandler()
     plot_handler.add_absolute_line(Coordinate(-100, 200), Coordinate(100, 100))
     plot_handler.add_angled_line(Coordinate(25, 25), 90, 100)
     

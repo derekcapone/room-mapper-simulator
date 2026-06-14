@@ -19,14 +19,25 @@
      <item>
       <widget class="QLabel" name="label">
        <property name="text">
-        <string>testing testing testing</string>
+        <string>Basic Room Painter</string>
        </property>
       </widget>
+     </item>
+     <item>
+      <widget class="RoomPainterPlotHandler" name="room_plot_widget" native="true"/>
      </item>
     </layout>
    </item>
   </layout>
  </widget>
+ <customwidgets>
+  <customwidget>
+   <class>RoomPainterPlotHandler</class>
+   <extends>QWidget</extends>
+   <header>ui_logic.room_painter_plot_handler</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
  <resources/>
  <connections/>
 </ui>
